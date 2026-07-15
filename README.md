@@ -27,7 +27,5 @@ Designed for:
 
 Stop wasting time creating your own learning system from scratch.
 
-The Cybersecurity Learning Dashboard gives you a structured workspace to organize your resources, track your progress, and focus on building cybersecurity skills.
-
-Grab your copy here: [Cybersecurity Learning Dashboard](https://www.notion.com/templates/cybersecurity-learning-dashboard)
+Get yours now: [Cybersecurity Learning Dashboard](https://www.notion.com/templates/cybersecurity-learning-dashboard)
 
