@@ -29,11 +29,5 @@ Stop wasting time creating your own learning system from scratch.
 
 The Cybersecurity Learning Dashboard gives you a structured workspace to organize your resources, track your progress, and focus on building cybersecurity skills.
 
-Grab your copy here:
-https://cherry-creative-design-studio.notion.site/Cybersecurity-Learning-Dashboard-fd36fdcbc4ce82208e8f01ff7f28e856
+Grab your copy here: [Cybersecurity Learning Dashboard](https://www.notion.com/templates/cybersecurity-learning-dashboard)
 
-### License
-
-This repository contains product information, documentation, and preview images only.
-
-The Notion template is protected and distributed through the official Notion Marketplace.
